@@ -217,5 +217,55 @@
       ]
     }
   ],
-  "lineage": []
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1133767129,
+    "repository": "jumpstartscaling/payload",
+    "revision": "ec6bba5b7924abc6a1beee55389afc78764bb69d",
+    "tree": "0b2f33e4b915c6ef001dc3387fe93b838ba8922c",
+    "source": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d",
+    "tracked_paths": 7724,
+    "operations": [
+      {
+        "operation": "Count documents matching a collection query",
+        "source": "https://github.com/jumpstartscaling/payload/blob/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src/index.ts#L156-L156",
+        "folder": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src",
+        "line": 156
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse ec6bba5b7924abc6a1beee55389afc78764bb69d^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only ec6bba5b7924abc6a1beee55389afc78764bb69d | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read count documents matching a collection query",
+        "command": "git show ec6bba5b7924abc6a1beee55389afc78764bb69d:packages/sdk/src/index.ts | nl -ba | sed -n '154,158p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
 }
