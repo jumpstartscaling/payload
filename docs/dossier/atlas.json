@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/payload",
+  "repository_id": 1133767129,
+  "revision": "ec6bba5b7924abc6a1beee55389afc78764bb69d",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Count documents matching a collection query",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 128 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 128
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 400 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 400
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 406 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 406
+    },
+    {
+      "id": "other",
+      "kind": "subsystem",
+      "name": "Other tracked objects",
+      "purpose": "The ledger classifies 500 paths under other tracked objects at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 500
+    },
+    {
+      "id": "src",
+      "kind": "subsystem",
+      "name": "Implementation files",
+      "purpose": "The ledger classifies 3,790 paths under implementation files at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 3790
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 2,499 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 2499
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "packages/sdk/src/index.ts",
+      "purpose": "Delegate a typed collection count request to the SDK helper and return the number of matching documents.",
+      "owner": "Pending review",
+      "entry": "packages/sdk/src/index.ts",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d",
+      "claim": "The checked tree contains 7724 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/payload/commit/ec6bba5b7924abc6a1beee55389afc78764bb69d",
+      "claim": "The pinned commit names tree 0b2f33e4b915c6ef001dc3387fe93b838ba8922c."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d",
+      "claim": "The coverage ledger groups all 7724 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/payload",
+      "revision": "ec6bba5b7924abc6a1beee55389afc78764bb69d",
+      "path": "packages/sdk/src/index.ts",
+      "start_line": 156,
+      "end_line": 156,
+      "anchor": "return count(this, options, init)",
+      "url": "https://github.com/jumpstartscaling/payload/blob/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src/index.ts#L156-L156"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/payload/blob/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src/index.ts#L153",
+      "claim": "The input is CountOptions<T, TSlug>. The promise resolves to an object with numeric totalDocs.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/payload/blob/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src/index.ts#L155",
+      "claim": "Delegate a typed collection count request to the SDK helper and return the number of matching documents.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Count documents matching a collection query",
+      "scope": "jumpstartscaling/payload@ec6bba5b7924abc6a1beee55389afc78764bb69d",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "ec6bba5b7924abc6a1beee55389afc78764bb69d"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "The input is CountOptions<T, TSlug>. The promise resolves to an object with numeric totalDocs.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1133767129,
+    "repository": "jumpstartscaling/payload",
+    "revision": "ec6bba5b7924abc6a1beee55389afc78764bb69d",
+    "tree": "0b2f33e4b915c6ef001dc3387fe93b838ba8922c",
+    "source": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d",
+    "tracked_paths": 7724,
+    "operations": [
+      {
+        "operation": "Count documents matching a collection query",
+        "source": "https://github.com/jumpstartscaling/payload/blob/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src/index.ts#L156-L156",
+        "folder": "https://github.com/jumpstartscaling/payload/tree/ec6bba5b7924abc6a1beee55389afc78764bb69d/packages/sdk/src",
+        "line": 156
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse ec6bba5b7924abc6a1beee55389afc78764bb69d^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only ec6bba5b7924abc6a1beee55389afc78764bb69d | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read count documents matching a collection query",
+        "command": "git show ec6bba5b7924abc6a1beee55389afc78764bb69d:packages/sdk/src/index.ts | nl -ba | sed -n '154,158p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
+}
